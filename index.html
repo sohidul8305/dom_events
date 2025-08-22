@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Events</title>
+</head>
+
+<body>
+    <h1>Dom Doma dom dom Events</h1>
+    <!-- option 1 for event handler -->
+    <button onclick="console.log(7)">Click Me</button>
+    <button onclick="console.log(63)">Hire Me</button>
+    <button id="" onclick="console.log('subcript')">pleace subscribe my channel</button>
+    <input type="text">
+    <br>
+    <!-- option 2 for  click event handler -->
+    <button onclick="makeYellow()">Make Yellow</button>
+    <button onclick="makeRed()">Make Red</button>
+    <button id="btn-make-purple">Make Purple</button>
+    <br>
+    <button id="btn-make-blue">Make Blue</button>
+    <button onclick="makeBlack()">Make Black </button>
+    <button onclick="makeGreen()">Make Green</button>
+    <button id="btn-make-pink">Make Pink</button>
+    <button id="btn-make-gold">Make gold</button>
+    <button id="btn-maroon">Meroon</button>
+    <br>
+    <!-- option 4: addEventListener -->
+    <button id="btn-make-pink"></button>
+
+    <script>
+        document.getElementById('btn-make-pink').addEventListener('click',
+            function makeGreen() {
+                document.body.style.backgroundColor = 'pink';
+            });
+    </script>
+    <script>
+        document.getElementById('btn-make-gold').addEventListener('click',
+            function makegold() {
+                document.body.style.backgroundColor = 'gold';
+            }
+        )
+
+
+
+
+
+    </script>
+
+    <script>
+
+
+
+
+        function makeYellow() {
+            document.body.style.backgroundColor = 'yellow';
+        }
+        function makeRed() {
+            document.body.style.background = 'red';
+        }
+        function makeBlack() {
+            document.body.style.backgroundColor = 'black';
+        }
+
+        function makeGreen() {
+            document.body.style.backgroundColor = 'Green';
+        }
+
+
+
+    </script>
+    <script src="events.js"></script>
+</body>
+
+</html>

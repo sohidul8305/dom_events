@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comment Box</title>
+    <style>
+        .comment {
+            border: 2px solid blue;
+            background-color: lightcyan;
+            margin: 10px;
+            padding: 10px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>My Awesome Comment Box. Write what in your mind!!!</h1>
+    <section>
+        <h3>All Comments here</h3>
+        <div id="comment-container">
+            <p class="comment">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Minus incidunt quisquam
+                architecto veritatis, non aliquam assumenda, voluptas sequi molestiae voluptatum excepturi? Perspiciatis
+                officia impedit id deserunt cumque nesciunt, dicta ab.</p>
+            <p class="comment">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Tempore voluptate maxime modi
+                quae doloremque maiores sed soluta minima. Voluptate mollitia corporis alias in possimus perspiciatis?
+                Velit eum cumque a minima!</p>
+            <p class="comment">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia expedita tempora nisi ab
+                quam quisquam reiciendis est fugit eligendi, porro quo enim delectus? Impedit sapiente harum veniam
+                dolor provident quaerat?</p>
+        </div>
+        <!-- <form> -->
+        <textarea name="" id="comment-text-box" cols="60" rows="5"></textarea>
+        <br>
+        <button id="btn-post-comment">post Comment</button>
+        <!-- </form> -->
+    </section>
+    <script>
+        // step-1: set an event handler to the button
+        document.getElementById('btn-post-comment')
+            .addEventListener('click', function () {
+                //    step-2: get the text written in the comment text 
+                const commentTextBox = document.getElementById
+                    ('comment-text-box');
+                const newComment = commentTextBox.value;
+                console.log(newComment);
+                // step-3 get the parent node where to publish comment
+                const commentContainer = document.getElementById
+                    ('comment-container')
+                console.log(commentContainer);
+
+                // step 4: create a comment p and set the innerText
+
+                const commentElement = document.createElement('p');
+                commentElement.classList.add('comment');
+                commentElement.innerText = newComment;
+                // step-5append the new p tag to the parent Node
+                commentContainer.appendChild(commentElement);
+                // step-6 clean the text area
+                commentTextBox.value = '';
+            })
+    </script>
+</body>
+
+</html>
